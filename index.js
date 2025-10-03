@@ -68,4 +68,4 @@ app.listen(3000, ()=>{
 
 
 
-// pertanyaan . mas itu yang kemaren pake hoppscotch nya itu cara nya pakai gimana mas ak liat di recordingannya wah sat set sat set aku tonton ulang" hampir 2 jam tetep gpaham cara pakainya . misal final project sesion 4 submision nya di hari sabtu bisa kah? ngaruh ga dapat sertifnya? 
+
